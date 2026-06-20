@@ -1,0 +1,6 @@
+{
+  "name": "BiblioGestão",
+  "description": "Sistema de gestão de biblioteca escolar e acervo público com controle de empréstimos, usuários e relatórios de leitura.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
